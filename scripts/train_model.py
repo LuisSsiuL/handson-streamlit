@@ -1,8 +1,8 @@
 """
 Train, evaluate and SAVE the models that the Streamlit app loads.
 
-Run (from this folder, venv active):
-    python train_model.py
+Run (from the repo folder, venv active):
+    python scripts/train_model.py
 
 The basic scikit-learn recipe (see the "Getting Started" page of the scikit-learn docs):
 1. prepare the data: dropna → get_dummies → train_test_split
